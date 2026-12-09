@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <!-- Górna ściana trawy -->
+  <polygon points="100,30 165,65 100,100 35,65" fill="#5cb85c" />
+  
+  <!-- Lewa ściana ziemi -->
+  <polygon points="35,65 100,100 100,170 35,135" fill="#795548" />
+  <!-- Prawa ściana ziemi (cień) -->
+  <polygon points="100,100 165,65 165,135 100,170" fill="#5d4037" />
+
+  <!-- Warstwa trawy spływająca na boki -->
+  <polygon points="35,65 100,100 100,118 85,110 75,118 55,108 35,118" fill="#4cae4c" />
+  <polygon points="100,100 165,65 165,118 145,108 125,118 115,110 100,118" fill="#449d44" />
+</svg>
