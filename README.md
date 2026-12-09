@@ -15,4 +15,4 @@
 * **Prezentacja portfolio** - opis moich umiejętności oraz głównych projektów (**PVMC.PL**, **BlockCode.eu**, pluginy Java).
 
 ##  Autor
-**Antek (`YoungTony_112`)** • [GitHub](https://github.com/yungtony112) • [YouTube](https://www.youtube.com/@YoungTony_112)
+**(`YoungTony_112`)** • [GitHub](https://github.com/yungtony112)
